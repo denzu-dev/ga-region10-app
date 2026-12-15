@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <defs>
+    <clipPath id="icon-clip">
+      <rect x="0" y="0" width="192" height="192" rx="44" ry="44" />
+    </clipPath>
+    <linearGradient id="bg-blue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#052160" />
+      <stop offset="65%" stop-color="#1346A8" />
+    </linearGradient>
+    <linearGradient id="clip-orange" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F97D22" />
+      <stop offset="100%" stop-color="#E65A0C" />
+    </linearGradient>
+    <filter id="drop-shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#04194A" flood-opacity="0.18" />
+    </filter>
+  </defs>
+
+  
+  <g clip-path="url(#icon-clip)">
+    
+    <rect x="0" y="0" width="192" height="192" fill="url(#bg-blue)" />
+
+    
+    <path d="M 0,118 C 52,102 135,134 192,100 L 192,192 L 0,192 Z" fill="#E9F1FE" />
+
+    
+    <rect x="36" y="34" width="100" height="127" rx="18" ry="18" fill="#1D5CE0" />
+
+    
+    <rect x="44" y="42" width="84" height="111" rx="12" ry="12" fill="#FFFFFF" />
+
+    
+    <g filter="url(#drop-shadow)">
+      <rect x="66" y="24" width="40" height="22" rx="9" ry="9" fill="url(#clip-orange)" />
+      <circle cx="86" cy="35" r="4.2" fill="#FFF3E8" />
+    </g>
+
+    
+    <rect x="54" y="58" width="19" height="19" rx="5" ry="5" fill="#DCE9FD" stroke="#1D5CE0" stroke-width="2.4" />
+    <path d="M 59,67.5 L 62.5,71.5 L 70,62" fill="none" stroke="#EA6210" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+
+    
+    <rect x="79" y="64" width="38" height="6" rx="3" ry="3" fill="#92A1B6" />
+
+    
+    <text x="86" y="108" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-weight="800" font-size="30" fill="#F19B13" text-anchor="middle" letter-spacing="0.5">GA</text>
+
+    
+    <text x="86" y="139" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-weight="800" font-size="27" fill="#174EC9" text-anchor="middle">10</text>
+
+    
+    <g filter="url(#drop-shadow)">
+      <path d="M 123,48 H 158 A 11,11 0 0 1 169,59 V 76 A 11,11 0 0 1 158,87 H 135 L 120,96 L 124,87 H 123 A 11,11 0 0 1 112,76 V 59 A 11,11 0 0 1 123,48 Z" fill="#32BEFA" />
+      
+      <rect x="123" y="60" width="34" height="4.8" rx="2.4" fill="#FFFFFF" />
+      <rect x="123" y="70" width="24" height="4.8" rx="2.4" fill="#DDF5FF" />
+    </g>
+
+    
+    <g filter="url(#drop-shadow)">
+      <rect x="23" y="121" width="46" height="36" rx="11" ry="11" fill="#1B56D6" stroke="#FFFFFF" stroke-width="3.5" />
+      <circle cx="46" cy="139" r="8.5" fill="#95C5FF" />
+      <circle cx="46" cy="139" r="4.2" fill="#FFFFFF" />
+    </g>
+  </g>
+</svg>
