@@ -1,0 +1,89 @@
+{
+  "id": "./",
+  "name": "Usulan & Komplain GA — Region 10",
+  "short_name": "GA Region 10",
+  "description": "Aplikasi Usulan Pengadaan, Komplain & Penugasan General Affairs Region 10",
+  "lang": "id",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "window-controls-overlay",
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "categories": [
+    "business",
+    "productivity",
+    "utilities"
+  ],
+  "prefer_related_applications": false,
+  "launch_handler": {
+    "client_mode": [
+      "navigate-existing",
+      "auto"
+    ]
+  },
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "screenshot-mobile.svg",
+      "sizes": "540x960",
+      "type": "image/svg+xml",
+      "form_factor": "narrow",
+      "label": "Tampilan Mobile Usulan & Komplain GA Region 10"
+    },
+    {
+      "src": "screenshot-desktop.svg",
+      "sizes": "1280x720",
+      "type": "image/svg+xml",
+      "form_factor": "wide",
+      "label": "Tampilan Desktop Dashboard GA Region 10"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Buat Usulan GA",
+      "short_name": "Usulan GA",
+      "description": "Formulir pengajuan usulan pengadaan General Affairs",
+      "url": "./?tab=usulan",
+      "icons": [
+        {
+          "src": "icon.svg",
+          "sizes": "512x512",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Input Komplain GA",
+      "short_name": "Komplain GA",
+      "description": "Formulir laporan komplain dan kerusakan fasilitas",
+      "url": "./?tab=komplain",
+      "icons": [
+        {
+          "src": "icon.svg",
+          "sizes": "512x512",
+          "type": "image/svg+xml"
+        }
+      ]
+    }
+  ]
+}
