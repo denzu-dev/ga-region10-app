@@ -1,17 +1,12 @@
 {
   "id": "./",
-  "name": "Usulan & Komplain GA — Region 10",
+  "name": "Usulan &amp; Komplain GA — Region 10",
   "short_name": "GA Region 10",
-  "description": "Aplikasi Usulan Pengadaan, Komplain & Penugasan General Affairs Region 10",
+  "description": "Aplikasi Usulan Pengadaan, Komplain &amp; Penugasan General Affairs Region 10",
   "lang": "id",
   "dir": "ltr",
   "start_url": "./",
   "scope": "./",
-  "scope_extensions": [
-    {
-      "origin": "https://denzu-dev.github.io"
-    }
-  ],
   "display": "standalone",
   "display_override": [
     "window-controls-overlay",
@@ -27,58 +22,23 @@
     "utilities"
   ],
   "prefer_related_applications": false,
-  "related_applications": [],
   "launch_handler": {
     "client_mode": [
       "navigate-existing",
       "auto"
     ]
   },
-  "edge_side_panel": {
-    "preferred_width": 480
-  },
-  "note_taking": {
-    "new_note_url": "./?tab=usulan"
-  },
-  "share_target": {
-    "action": "./?tab=komplain",
-    "method": "GET",
-    "params": {
-      "title": "title",
-      "text": "text",
-      "url": "url"
-    }
-  },
-  "protocol_handlers": [
-    {
-      "protocol": "web+garegion10",
-      "url": "./?tab=%s"
-    }
-  ],
-  "file_handlers": [
-    {
-      "action": "./?tab=komplain",
-      "accept": {
-        "image/*": [
-          ".jpg",
-          ".jpeg",
-          ".png",
-          ".webp"
-        ]
-      }
-    }
-  ],
   "icons": [
     {
-      "src": "icon-512.png",
+      "src": "icon.svg",
       "sizes": "512x512",
-      "type": "image/png",
+      "type": "image/svg+xml",
       "purpose": "any"
     },
     {
-      "src": "icon-512.png",
+      "src": "icon.svg",
       "sizes": "512x512",
-      "type": "image/png",
+      "type": "image/svg+xml",
       "purpose": "maskable"
     }
   ],
@@ -88,7 +48,7 @@
       "sizes": "540x960",
       "type": "image/svg+xml",
       "form_factor": "narrow",
-      "label": "Tampilan Mobile Usulan & Komplain GA Region 10"
+      "label": "Tampilan Mobile Usulan &amp; Komplain GA Region 10"
     },
     {
       "src": "screenshot-desktop.svg",
@@ -106,9 +66,9 @@
       "url": "./?tab=usulan",
       "icons": [
         {
-          "src": "icon-512.png",
+          "src": "icon.svg",
           "sizes": "512x512",
-          "type": "image/png"
+          "type": "image/svg+xml"
         }
       ]
     },
@@ -119,9 +79,9 @@
       "url": "./?tab=komplain",
       "icons": [
         {
-          "src": "icon-512.png",
+          "src": "icon.svg",
           "sizes": "512x512",
-          "type": "image/png"
+          "type": "image/svg+xml"
         }
       ]
     }
