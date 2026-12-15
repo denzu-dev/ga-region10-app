@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Usulan &amp; Komplain GA — Region 10",
+  "name": "Usulan &amp;amp; Komplain GA — Region 10",
   "short_name": "GA Region 10",
-  "description": "Aplikasi Usulan Pengadaan, Komplain &amp; Penugasan General Affairs Region 10",
+  "description": "Aplikasi Usulan Pengadaan, Komplain &amp;amp; Penugasan General Affairs Region 10",
   "lang": "id",
   "dir": "ltr",
   "start_url": "./",
@@ -30,8 +30,8 @@
   },
   "icons": [
     {
-      "src": "icon.svg",
-      "sizes": "512x512",
+      "src": "icon192.svg",
+      "sizes": "192x192",
       "type": "image/svg+xml",
       "purpose": "any"
     },
@@ -48,7 +48,7 @@
       "sizes": "540x960",
       "type": "image/svg+xml",
       "form_factor": "narrow",
-      "label": "Tampilan Mobile Usulan &amp; Komplain GA Region 10"
+      "label": "Tampilan Mobile Usulan &amp;amp; Komplain GA Region 10"
     },
     {
       "src": "screenshot-desktop.svg",
