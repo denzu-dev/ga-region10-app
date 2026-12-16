@@ -10,8 +10,10 @@
   <meta name="apple-mobile-web-app-title" content="GA Region 10" />
   <meta name="application-name" content="GA Region 10" />
   <meta name="description" content="Sistem Usulan Pengadaan, Komplain & Penugasan General Affairs Region 10" />
-  <link rel="icon" type="image/svg+xml" href="icon.svg" />
-  <link rel="apple-touch-icon" href="icon.svg" />
+  <link rel="icon" type="image/png" sizes="192x192" href="icon192.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="icon-512.png" />
+  <link rel="icon" type="image/svg+xml" sizes="512x512" href="icon.svg" />
+  <link rel="apple-touch-icon" sizes="512x512" href="icon-512.png" />
   <link rel="manifest" href="manifest.json" />
   <title>Usulan &amp; Komplain GA — Region 10</title>
   <script src="https://cdn.tailwindcss.com"></script>
@@ -4548,6 +4550,14 @@
       refreshReferenceCodes();
       syncNavVisibilityByRole();
       bindDynamicListDelegation();
+
+      try {
+        const urlParams = new URLSearchParams(window.location.search);
+        const initialTab = String(urlParams.get('tab') || '').trim().toLowerCase();
+        if (['usulan', 'komplain', 'riwayat', 'proses', 'penugasan', 'users'].includes(initialTab)) {
+          switchTab(initialTab);
+        }
+      } catch (e) {}
 
       startSplashAutoHide();
       startAutoSyncLoop();
